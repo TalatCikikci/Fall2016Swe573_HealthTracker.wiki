@@ -1,4 +1,4 @@
-System will provide feedback to the user about the amount of food that could be consumed to reach a healthy daily calorie value.
+System will provide feedback to the user about their calorie performance according to their BMI value and the daily net calorie.
 
 This healthy value will be determined based on the [BMI Calculation](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/BMI-Calculation) for that user.
 
