@@ -1,17 +1,17 @@
 This page contains the root directory for customer's requirements. Please use the following table of contents to navigate to the desired requirement.
 
-- [User Profile](/User-Profile)
- - Create Profile
- - Update Profile
-- USDA Food DB API Integration
-- Calorie Calculation
- - Food Consumed
- - Energy Expended
- - Provide Feedback
-- Diet Recommendation
-- BMI Calculation
-- Food History
-- Calorie Trends
-- System Gamification
-- Language Restrictions
-- Web Server Retrictions
+- [User Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/User-Profile)
+ - [Create Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+ - [Update Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [USDA Food DB API Integration](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Calorie Calculation](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+ - [Food Consumed](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+ - [Energy Expended](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+ - [Provide Feedback](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Diet Recommendation](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [BMI Calculation](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Food History](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Calorie Trends](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [System Gamification](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Language Restrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
+- [Web Server Retrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki)
