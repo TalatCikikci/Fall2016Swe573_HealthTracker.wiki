@@ -1,6 +1,6 @@
 This page contains the root directory for customer's requirements. Please use the following table of contents to navigate to the desired requirement.
 
-- User Profile
+- [User Profile](/User-Profile)
  - Create Profile
  - Update Profile
 - USDA Food DB API Integration
