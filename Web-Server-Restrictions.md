@@ -1,1 +1,1 @@
-System must either use Apache Tomcat or Tornado web servers.
+System must either use Apache Tomcat or Tornado web server.
