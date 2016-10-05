@@ -37,3 +37,5 @@ Following is a list of questions directed at the customer, regarding the ambigui
 **18-** **If recipes can be saved**, will they be available to other users? Not recommended since recipes may vary a lot from one person to the other.
 
 **19-** "*It will show information about the food in terms of its weight and percentage of recommended intake*". In this sentence what is meant by "*showing percentage of recommended intake*"? Should the system say something like "You have over-consumed x by %25"? Could you give an exemplary use case that explains this functionality and what is meant by this sentence?
+
+**20-** "User experience must be motivating". Should the system contain aspects of gamification? Do you have any functionality regarding this motivating experience, or are the developers free to use their imagination?
