@@ -13,6 +13,6 @@ This page contains the root directory for customer's requirements. Please use th
 6. [Food History](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Food-History)
 7. [Calorie Trends](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Calorie-Trends)
 8. [System Gamification](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/System-Gamification)
-9. [Constraints](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/System-Gamification)
+9. [Constraints](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Constraints)
  1. [Language Restrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Language-Restrictions)
  2. [Web Server Retrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Web-Server-Restrictions)
