@@ -1,8 +1,11 @@
 This page contains the root directory for customer's requirements. Please use the following table of contents to navigate to the desired requirement.
 
 1. [User Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/User-Profile)
-  1. [Create Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Create-Profile)
-  2. [Update Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Update-Profile)
+ 1. [Create Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Create-Profile)
+ 2. [Update Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Update-Profile)
+ 3. [Change Password](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Change-Password)
+ 4. [Forgot Password](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Forgot-Password)
+ 5. [Delete Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Delete-Profile)
 2. [USDA Food DB API Integration](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/USDA-Food-DB-API-Integration)
 3. [Calorie Calculation](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Calorie-Calculation)
  1. [Food Consumed](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Food-Consumed)
