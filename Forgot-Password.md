@@ -1,0 +1,1 @@
+Users will have the ability to recover their accounts in case they have forgotten their password.
