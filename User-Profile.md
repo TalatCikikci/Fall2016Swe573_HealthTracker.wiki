@@ -18,3 +18,6 @@ User profiles will have the following information:
 User Profile has two sub-requirements:
  - [Create Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Create-Profile)
  - [Update Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Update-Profile)
+ - [Change Password](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Change-Password)
+ - [Forgot Password](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Forgot-Password)
+ - [Delete Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Delete-Profile)
