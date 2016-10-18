@@ -5,5 +5,5 @@ This page contains the references for certain information used on the applicatio
 Website of U.S. National Institutes of Health can be found [here](https://www.dsld.nlm.nih.gov/dsld/dailyvalue.jsp).
 
 There are two different tables; 
-- first one is for ages 4 and more considering a 2000 calorie diet.
-- second one is for ages below 4, and for lactating or pregnant women.
+- first one is for ages 4 and more considering a 2000 calorie diet. [(can also be found here)](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Daily-Recommended-Nutrition-Intake#table-1)
+- second one is for ages below 4, and for lactating or pregnant women. [(Can also be found here)](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Daily-Recommended-Nutrition-Intake#table-2)
