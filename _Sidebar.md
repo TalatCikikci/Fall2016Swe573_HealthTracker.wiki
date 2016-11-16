@@ -3,3 +3,4 @@
 * [Clarification Questions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Clarification-Questions) 
   * [Mockups](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Mockups)
 * [Resources](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Resources)
+* [Design Decisions and Research](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Design-Decisions-and-Research)
