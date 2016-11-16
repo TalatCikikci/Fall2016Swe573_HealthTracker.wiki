@@ -14,3 +14,5 @@ This page contains the research done on certain subjects, key points learned and
 
 Changing the hashing algorithm only requires a line to be added in **PASSWORD_HASHERS** configuration, after the hashing algorithm's library is installed. Django handles the backward compatibility itself. Since it is easy to include and recommended by Django, this hashing system will be used.
 
+NOTE: As of Django version 1.10, Argon2 is already in the **PASSWORD_HASHERS** configuration, but it needs to be moved to the first position to be used as the primary hashing algorithm.
+
