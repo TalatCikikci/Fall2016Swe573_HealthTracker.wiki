@@ -1,0 +1,16 @@
+This page contains the research done on certain subjects, key points learned and design decisions made according to them.
+
+## Python vs Java
+
+## Django vs Flask
+
+## Django Authentication Module
+
+## Extending vs Substituting the Django User Model
+
+## Argon2 Password Encryption
+
+**Argon2** is the winner of the [Password Hashing Competition](https://password-hashing.net/) which took place in 2015. Password Hashing Competition was an initiative to establish a standard hashing algorithm that is modern and relevant for all platforms. Django [**recommends**](https://docs.djangoproject.com/en/1.10/topics/auth/passwords/#using-argon2-with-django) the usage of Argon2 as the password hashing algorithm.
+
+Changing the hashing algorithm only requires a line to be added in **PASSWORD_HASHERS** configuration, after the hashing algorithm's library is installed. Django handles the backward compatibility itself. Since it is easy to include and recommended by Django, this hashing system will be used.
+
