@@ -16,3 +16,8 @@ Changing the hashing algorithm only requires a line to be added in **PASSWORD_HA
 
 **NOTE:** As of Django version 1.10, Argon2 is already in the **PASSWORD_HASHERS** configuration, but it needs to be moved to the first position to be used as the primary hashing algorithm.
 
+**Links:**
+- [Wikipedia](https://en.wikipedia.org/wiki/Argon2)
+- [Specification](https://www.cryptolux.org/images/0/0d/Argon2.pdf)
+- [GitHub Repository](https://github.com/p-h-c/phc-winner-argon2)
+
