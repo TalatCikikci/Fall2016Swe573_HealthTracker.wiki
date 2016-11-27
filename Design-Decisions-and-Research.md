@@ -16,7 +16,7 @@ Changing the hashing algorithm only requires a line to be added in **PASSWORD_HA
 
 **NOTE:** As of Django version 1.10, Argon2 is already in the **PASSWORD_HASHERS** configuration, but it needs to be moved to the first position to be used as the primary hashing algorithm.
 
-**NOTE2:** Do not forget to migrate the new settings into the database. Otherwise the authentication module will use the older hashing algorithm for authentication.
+**NOTE2:** Do not forget to migrate the new settings into the database. Otherwise the [authentication module will use the older hashing algorithm for authentication](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Troubleshooting#changing-the-hashing-algorithm).
 
 **Links:**
 - [Wikipedia](https://en.wikipedia.org/wiki/Argon2)
