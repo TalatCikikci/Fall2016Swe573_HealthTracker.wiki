@@ -62,3 +62,11 @@ The server is currently unavailable (because it is overloaded or down for mainte
 
 **Links:**
 - [Wikipedia](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+## Usage of "Requests" Library for Python
+
+"Requests" is a community-made library that allows an easy implementation for applications that use HTTP/1.1 requests to provide or consume RESTful APIs.
+
+- [Homepage](http://docs.python-requests.org/en/master/)
+- [Wikipedia](https://en.wikipedia.org/wiki/Requests_(software))
+- [GitHub Repository](https://github.com/kennethreitz/requests)
