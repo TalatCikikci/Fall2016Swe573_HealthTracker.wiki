@@ -23,3 +23,22 @@ Changing the hashing algorithm only requires a line to be added in **PASSWORD_HA
 - [Specification](https://www.cryptolux.org/images/0/0d/Argon2.pdf)
 - [GitHub Repository](https://github.com/p-h-c/phc-winner-argon2)
 
+## List of Useful HTTP Responses
+
+Following is a list of responses that may be used as a quick reference if received during operation.
+
+1xx - Informational
+2xx - Success
+3xx - Redirection
+4xx - Client Error
+5xx - Server Error
+
+#### 200 OK
+Standard response for successful HTTP requests. The actual response will depend on the request method used. In a GET request, the response will contain an entity corresponding to the requested resource. In a POST request, the response will contain an entity describing or containing the result of the action.
+
+#### 302 Found
+
+
+
+**Links:**
+- [Wikipedia](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
