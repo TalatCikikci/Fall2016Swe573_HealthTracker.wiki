@@ -37,8 +37,22 @@ Following is a list of responses that may be used as a quick reference if receiv
 Standard response for successful HTTP requests. The actual response will depend on the request method used. In a GET request, the response will contain an entity corresponding to the requested resource. In a POST request, the response will contain an entity describing or containing the result of the action.
 
 #### 302 Found
+This is an example of industry practice contradicting the standard. The HTTP/1.0 specification (RFC 1945) required the client to perform a temporary redirect (the original describing phrase was "Moved Temporarily"), but popular browsers implemented 302 with the functionality of a 303 See Other. Therefore, HTTP/1.1 added status codes 303 and 307 to distinguish between the two behaviours. However, some Web applications and frameworks use the 302 status code as if it were the 303.
 
+#### 403 Forbidden
+The request was a valid request, but the server is refusing to respond to it. The user might be logged in but does not have the necessary permissions for the resource.
 
+#### 404 Not Found
+The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.
+
+#### 408 Request Time-out
+The server timed out waiting for the request. According to HTTP specifications: "The client did not produce a request within the time that the server was prepared to wait. The client MAY repeat the request without modifications at any later time."
+
+#### 500 Internal Server Error
+A generic error message, given when an unexpected condition was encountered and no more specific message is suitable.
+
+#### 503 Service Unavailable
+The server is currently unavailable (because it is overloaded or down for maintenance). Generally, this is a temporary state.
 
 **Links:**
 - [Wikipedia](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
