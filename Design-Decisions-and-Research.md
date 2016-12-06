@@ -70,3 +70,5 @@ The server is currently unavailable (because it is overloaded or down for mainte
 - [Homepage](http://docs.python-requests.org/en/master/)
 - [Wikipedia](https://en.wikipedia.org/wiki/Requests_(software))
 - [GitHub Repository](https://github.com/kennethreitz/requests)
+
+## Creating Custom Signals for User Creation
