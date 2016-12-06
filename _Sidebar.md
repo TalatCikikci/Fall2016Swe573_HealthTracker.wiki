@@ -5,3 +5,4 @@
 * [Resources](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Resources)
 * [Design Decisions and Research](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Design-Decisions-and-Research)
 * [Troubleshooting](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Troubleshooting)
+* [Project Plan](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Project-Plan)
