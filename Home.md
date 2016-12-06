@@ -1,4 +1,4 @@
-![Fitster Logo](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/images/logo.png)
+![Fitster Logo](images/logo.png)
 
 
 ***
