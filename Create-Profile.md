@@ -12,6 +12,11 @@ User will have to fill in the following fields during profile creation:
 - Height
 - Weight
 ```
+
+There is also an optional field that can be filled if the user wishes to:
+```
+- Notes
+```
 - There should be a uniqueness check for username.
 - The value entered in "Password" and "Verify Password" fields must match for a successful sign-up.
 - Gender should be selected from a drop-down list.
