@@ -22,5 +22,6 @@ There is also an optional field that can be filled if the user wishes to:
 - The value entered in "Password" and "Verify Password" fields must match for a successful sign-up.
 - Gender should be selected from a drop-down list.
 - There should be an indicator for the unit next to "Height" (cm) and "Weight" (kg) fields.
-- Height and Weight fields should only accept numbers.
-- First Name and Last Name fields should only accept letters.
+- Height and Weight fields should only accept positive numbers.
+- "Password" and "Verify Password" fields should be masked.
+- Email Address field should validate for correct email format.
