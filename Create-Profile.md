@@ -7,6 +7,7 @@ User will have to fill in the following fields during profile creation:
 - Verify Password
 - First Name
 - Last Name
+- Email Address
 - Date of Birth
 - Gender
 - Height
