@@ -1,0 +1,1 @@
+Users should be able to log the physical activities they have performed, and their calorie expenditure associated with it.
