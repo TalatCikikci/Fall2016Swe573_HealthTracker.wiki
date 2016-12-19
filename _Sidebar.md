@@ -4,6 +4,7 @@
   * [Mockups](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Mockups)
 * [Resources](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Resources)
 * [Design Decisions and Research](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Design-Decisions-and-Research)
+  * [Sequence Diagrams](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Sequence-Diagrams)
   * [Database Design](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Database-Design)
 * [Troubleshooting](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Troubleshooting)
 * [Project Plan](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Project-Plan)
