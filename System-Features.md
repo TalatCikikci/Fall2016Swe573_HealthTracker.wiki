@@ -1,5 +1,7 @@
 This page contains the root directory for customer's requirements. Please use the following table of contents to navigate to the desired requirement.
 
+[[[images/diagram/FitsterUseCaseDiagram.png]]](images/diagram/FitsterUseCaseDiagram.png)
+
 1. [User Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/User-Profile)
  1. [Create Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Create-Profile)
  2. [Update Profile](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Update-Profile)
