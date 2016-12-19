@@ -21,4 +21,4 @@ This page contains the root directory for customer's requirements. Please use th
 9. [System Gamification](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/System-Gamification)
 10. [Constraints](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Constraints)
  1. [Language Restrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Language-Restrictions)
- 2. [Web Server Retrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Web-Server-Restrictions)
+ 2. [Web Server Restrictions](https://github.com/TalatCikikci/Fall2016Swe573_HealthTracker/wiki/Web-Server-Restrictions)
