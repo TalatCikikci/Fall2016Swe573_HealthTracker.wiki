@@ -71,4 +71,33 @@ The server is currently unavailable (because it is overloaded or down for mainte
 - [Wikipedia](https://en.wikipedia.org/wiki/Requests_(software))
 - [GitHub Repository](https://github.com/kennethreitz/requests)
 
-## Creating Custom Signals for User Creation
+## Creating Custom Signals
+
+"Signals" are an important and very helpful module of Django framework. They allow for certain actions to be triggered at certain events in the system. Django has some built-in signals such as "pre-save" and "post-save" which perform tasks before and after a data is saved at the databaase respectively. Yet the built-in signals are not sufficient for Fitster application. Hence; some new signals have been implemented.
+
+The implemented signals reside in the "signals.py" file.
+```
+# user_initiated signal will be used to inform the system of a new user being
+# saved to the datbase
+user_initiated = django.dispatch.Signal(
+                providing_args=["instance", 
+                                "dateofbirth", 
+                                "gender", 
+                                "height", 
+                                "weight", 
+                                "notes"])
+
+# item_added signal will inform the system of a new item being saved by the 
+# user.
+item_added = django.dispatch.Signal(
+                providing_args=["itemno", 
+                                "itemname", 
+                                "itemquantity", 
+                                "itemunit", 
+                                "itemdate", 
+                                "userid"])
+```
+  
+The "user_initiated" signal fires off after a user has been created in the database, so that a user already exists when additional information with One-to-One relation to that user is being inserted. Otherwise system cannot relate the inserted information to a user and raises an exception. Built-in "user_created" signal caused the aforementioned exception.
+  
+The "item_added" signal fires off whenever a user declares that a food has been consumed or an activity has been done. This signal allows the insertion of required information to the database after the declarations.
